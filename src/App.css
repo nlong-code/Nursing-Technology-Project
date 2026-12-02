@@ -119,3 +119,67 @@ h1, h2, h3 { font-family: Manrope, sans-serif; color: var(--navy); line-height: 
   .page-section { padding-top: 48px; }
   .fact-panel { align-items: flex-start; flex-direction: column; gap: 8px; }
 }
+
+/* Additional polish for Nursing Technology Project */
+
+html {
+  scroll-behavior: smooth;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.feature-card,
+.invention-card,
+.future-item {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover,
+.invention-card:hover,
+.future-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px #33225b20;
+}
+
+.primary-button {
+  cursor: pointer;
+}
+
+.page-heading {
+  padding-bottom: 12px;
+}
+
+.site-footer a {
+  color: #ffd66f;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: #ffffff;
+}
+
+.hero-portrait {
+  transition: transform 0.3s ease;
+}
+
+.portrait-frame:hover .hero-portrait {
+  transform: scale(1.015);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+
+
+
