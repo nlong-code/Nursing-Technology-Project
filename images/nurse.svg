@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" role="img" aria-label="Illustration of a Black nurse in blue scrubs">
+<defs>
+ <linearGradient id="scrubs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48b7b1"/><stop offset="1" stop-color="#147c83"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b4e35"/><stop offset="1" stop-color="#603522"/></linearGradient>
+</defs>
+<circle cx="260" cy="260" r="220" fill="#d8eeeb"/>
+<path d="M145 205 Q93 120 160 65 Q235 -5 324 47 Q405 93 365 208 Q343 260 300 244 L174 246Z" fill="#171b25"/>
+<path d="M177 153 Q175 91 255 84 Q337 84 345 163 L332 252 Q319 314 260 320 Q199 314 183 252Z" fill="url(#skin)"/>
+<path d="M177 167 Q183 90 255 83 Q328 86 345 165 Q317 139 303 114 Q260 151 187 145Z" fill="#171b25"/>
+<path d="M209 188 Q224 179 239 188 M278 188 Q293 179 308 188" fill="none" stroke="#30201d" stroke-width="6" stroke-linecap="round"/>
+<path d="M246 232 Q260 240 275 231" fill="none" stroke="#3e211d" stroke-width="5" stroke-linecap="round"/>
+<path d="M237 254 Q260 266 284 253" fill="none" stroke="#fff0e8" stroke-width="7" stroke-linecap="round"/>
+<path d="M228 303 L228 340 L292 340 L292 303" fill="url(#skin)"/>
+<path d="M103 560 L121 420 Q135 356 202 338 L228 328 L260 377 L293 328 L324 338 Q390 357 402 420 L419 560Z" fill="url(#scrubs)"/>
+<path d="M228 328 L260 377 L293 328 L312 344 L281 403 L239 403 L209 344Z" fill="#f6fbfb"/>
+<path d="M260 378 L260 560" stroke="#d8f2ef" stroke-width="4"/>
+<path d="M171 379 Q145 398 151 453" fill="none" stroke="#e3b75f" stroke-width="7" stroke-linecap="round"/>
+<path d="M151 453 Q153 500 189 500 Q224 500 224 468 Q224 440 201 435" fill="none" stroke="#e3b75f" stroke-width="7" stroke-linecap="round"/>
+<circle cx="201" cy="435" r="8" fill="#e3b75f"/>
+<rect x="296" y="399" width="58" height="72" rx="8" fill="#f5fbfa" opacity=".95"/>
+<path d="M310 421 H340 M310 436 H340 M310 451 H332" stroke="#168b88" stroke-width="5" stroke-linecap="round"/>
+<path d="M168 115 Q147 51 224 33 Q308 9 352 82 Q310 59 271 72 Q229 86 168 115Z" fill="#171b25"/>
+<path d="M151 157 Q126 169 143 201 Q155 220 177 203" fill="url(#skin)"/>
+<path d="M345 157 Q369 169 354 201 Q342 220 324 203" fill="url(#skin)"/>
+<circle cx="260" cy="58" r="15" fill="#e7bb68"/>
+<path d="M252 58 H268 M260 50 V66" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>
