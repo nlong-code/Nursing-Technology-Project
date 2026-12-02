@@ -27,7 +27,7 @@ function Home() {
             <div className="portrait-frame">
               <img
                 className="hero-portrait"
-                src="/images/norma-nurse.png"
+                src={`${import.meta.env.BASE_URL}images/norma-nurse.png`}
                 alt="Nurse portrait wearing a white nurse cap and navy scrubs"
               />
               <span className="portrait-tag">Care • Compassion • Innovation</span>
