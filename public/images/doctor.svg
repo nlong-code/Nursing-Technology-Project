@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" role="img" aria-label="Illustration of a Black doctor wearing a white coat">
+<defs>
+ <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce8ed"/></linearGradient>
+ <linearGradient id="skin2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9a5c40"/><stop offset="1" stop-color="#68402e"/></linearGradient>
+</defs>
+<circle cx="260" cy="260" r="220" fill="#dcefed"/>
+<path d="M159 198 Q115 91 199 45 Q290 -4 354 74 Q393 123 348 222 L174 238Z" fill="#171b25"/>
+<path d="M180 157 Q183 91 260 88 Q335 91 340 164 L329 249 Q313 310 260 318 Q207 310 190 249Z" fill="url(#skin2)"/>
+<path d="M179 160 Q180 93 258 85 Q326 84 342 159 Q301 142 278 117 Q233 150 179 143Z" fill="#171b25"/>
+<path d="M210 187 Q225 179 239 187 M280 187 Q294 179 308 187" fill="none" stroke="#2d211e" stroke-width="6" stroke-linecap="round"/>
+<path d="M246 232 Q260 239 274 232" fill="none" stroke="#3c211d" stroke-width="5" stroke-linecap="round"/>
+<path d="M228 255 Q260 274 292 255" fill="none" stroke="#f2d2c5" stroke-width="5" stroke-linecap="round"/>
+<path d="M230 300 L230 342 L290 342 L290 300" fill="url(#skin2)"/>
+<path d="M91 560 L118 416 Q131 357 202 338 L230 330 L260 379 L290 330 L319 338 Q390 357 402 416 L429 560Z" fill="url(#coat)"/>
+<path d="M230 330 L260 379 L290 330 L313 349 L279 418 L241 418 L207 349Z" fill="#168b88"/>
+<path d="M260 379 L260 560" stroke="#c8d9e0" stroke-width="4"/>
+<path d="M207 352 L183 409 L217 443 L240 405Z M313 352 L337 409 L303 443 L280 405Z" fill="#fff"/>
+<path d="M181 410 L211 444 L197 473 L167 449Z" fill="#d6e4e9"/>
+<path d="M339 410 L309 444 L323 473 L353 449Z" fill="#d6e4e9"/>
+<rect x="297" y="414" width="48" height="63" rx="7" fill="#eaf4f3" stroke="#b8cbd3" stroke-width="3"/>
+<path d="M308 430 H334 M308 444 H334 M308 458 H327" stroke="#168b88" stroke-width="4" stroke-linecap="round"/>
+<path d="M161 120 Q149 50 225 32 Q308 10 356 87 Q308 59 267 74 Q220 91 161 120Z" fill="#171b25"/>
+<circle cx="260" cy="55" r="14" fill="#e7bb68"/>
+<path d="M253 55 H267 M260 48 V62" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>
